@@ -1,11 +1,11 @@
 {
   "Neglected disease": {
     "candidatesWithPriority": 234,
-    "totalCandidates": 1883
+    "totalCandidates": 1882
   },
   "Emerging infectious disease": {
-    "candidatesWithPriority": 20,
-    "totalCandidates": 1185
+    "candidatesWithPriority": 255,
+    "totalCandidates": 3470
   },
   "Womens Health": {
     "candidatesWithPriority": 0,
