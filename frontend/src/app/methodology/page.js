@@ -91,14 +91,15 @@ const EID_PATHOGENS = [
 
 const GYNAE = [
   ['Endometriosis', '\u2713', '\u2713', '\u2713', '\u2713'],
-  ['Polyendocrine metabolic ovarian syndrome (PMOS)', '\u2713', '\u2713', '\u2713', '\u2713'],
+  ['Polyendocrine metabolic ovarian syndrome', '\u2713', '\u2713', '\u2713', '\u2713'],
   ['Uterine fibroids', '\u2713', '\u2713', '\u2713', '\u2713'],
 ];
 
 const MATERNAL = [
-  ['Preterm labour/birth', '\u2713', '\u2713', '\u2713', '\u2713', '\u2013'],
-  ['Preeclampsia/eclampsia', '\u2713', '\u2713', '\u2713', '\u2713', '\u2013'],
+  ['Maternal anaemia', '\u2713', '\u2713', '\u2713', '\u2713', '\u2013'],
   ['Postpartum haemorrhage', '\u2713', '\u2713', '\u2713', '\u2013', '\u2713'],
+  ['Preeclampsia/eclampsia', '\u2713', '\u2713', '\u2713', '\u2713', '\u2013'],
+  ['Preterm labour/birth', '\u2713', '\u2713', '\u2713', '\u2713', '\u2013'],
 ];
 
 const STI = [
@@ -840,7 +841,7 @@ function WhatWeTrackContent({ openAnnex, setOpenAnnex, onPartialClick }) {
         {openAnnex === 'c' && (
           <div className="px-5 pb-5 border-t border-gray-200">
             <p className="text-xs text-gray-400 font-semibold uppercase tracking-wider mt-4 mb-3">
-              9 CONDITIONS &middot; 3 GROUPS
+              {GYNAE.length + MATERNAL.length + STI.length} CONDITIONS &middot; 3 GROUPS
             </p>
             <div className="space-y-3 text-sm text-gray-700 leading-relaxed mb-6">
               <p>{t('methodology.what_we_track.annex_c.summary')}</p>
