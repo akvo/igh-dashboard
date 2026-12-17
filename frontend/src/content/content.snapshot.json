@@ -318,7 +318,7 @@
   "methodology.where_information.source_4_title": "Matching reference",
   "methodology.where_information.title": "Where the information comes from",
   "pipeline_explorer.page.title": "Pipeline Explorer",
-  "pipeline_explorer.table_builder.candidates_approved.description": "Candidates and approved products in a single table — useful for comparing the pipeline of in-development assets against what has already reached market. Filter by global health area, disease, product type or R&D stage, then sort and choose columns to fit the question at hand.",
+  "pipeline_explorer.table_builder.candidates_approved.description": "Candidates and approved products in a single table — useful for comparing the pipeline of in-development assets against what has already reached market. Filter by global health area, disease, product type or R&D stage, then sort and choose columns as needed. To find a strain within a pathogen, filter on Target — BDBV, for example.",
   "pipeline_explorer.table_builder.candidates_approved.title": "Candidates & approved products",
   "pipeline_explorer.table_builder.clinical_trials.description": "Clinical trials joined to the candidates they study — useful for tracing trial activity back to specific assets in the pipeline. Filter by global health area, disease or product type, then choose columns for trial-level detail.",
   "pipeline_explorer.table_builder.clinical_trials.title": "Clinical trials & candidates",
