@@ -100,7 +100,7 @@ pipeline_explorer:
         x_axis: Number of approved products
     candidates:
       table:
-        description: "A matrix of candidates scoped by the page-level filters, with per-column filters below each header to narrow further. Each row gives candidate-level detail: name, R&D stage, developer, indication and more."
+        description: "A matrix of candidates scoped by the page-level filters, with per-column filters below each header to narrow further. Each row gives candidate-level detail: name, R&D stage, developer, indication and more. To find a strain within a pathogen, filter on Target — BDBV, for example."
         empty: No candidates found
         title: Selected candidates
       kpi:

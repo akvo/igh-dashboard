@@ -364,7 +364,7 @@
   "pipeline_explorer.visual_insights.candidates.kpi.neglected_diseases": "The number of those candidates addressing neglected diseases.",
   "pipeline_explorer.visual_insights.candidates.kpi.total": "The number of active candidates in development that match the current filters.",
   "pipeline_explorer.visual_insights.candidates.kpi.womens_health": "The number of those candidates addressing women's health conditions.",
-  "pipeline_explorer.visual_insights.candidates.table.description": "A matrix of candidates scoped by the page-level filters, with per-column filters below each header to narrow further. Each row gives candidate-level detail: name, R&D stage, developer, indication and more.",
+  "pipeline_explorer.visual_insights.candidates.table.description": "A matrix of candidates scoped by the page-level filters, with per-column filters below each header to narrow further. Each row gives candidate-level detail: name, R&D stage, developer, indication and more. To find a strain within a pathogen, filter on Target — BDBV, for example.",
   "pipeline_explorer.visual_insights.candidates.table.empty": "No candidates found",
   "pipeline_explorer.visual_insights.candidates.table.title": "Selected candidates",
   "pipeline_explorer.visual_insights.candidates.top5_disease.description": "Ranks the five diseases with the most candidates, with bars colour-coded by global health area. Reflects the active filters.",
