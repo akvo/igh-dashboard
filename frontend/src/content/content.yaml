@@ -574,7 +574,7 @@ methodology:
     annex_c:
       title: Women’s health
       label: Annex C
-      summary: "Women’s health covers nine conditions in three groups: three gynaecological conditions, three maternal conditions, and three sexually transmitted infections carrying a risk of antimicrobial resistance. The product areas tracked differ by group, so each group has its own table."
+      summary: "Women’s health covers ten conditions in three groups: three gynaecological conditions, four maternal conditions, and three sexually transmitted infections carrying a risk of antimicrobial resistance. The product areas tracked differ by group, so each group has its own table."
       qualifying: Across all three groups, a product qualifies whether it is a new entity, an existing product being repurposed or extended to a new label, or a new formulation or dose of something already registered. Predictive or diagnostic strategies with no identifiable product are not tracked, and neither are risk models that combine several separately evaluated parameters into a single entry, nor clinical guidelines and criteria, which are not products.
       gynae_title: Gynaecological conditions
       gynae_p1: Products are tracked where they prevent or treat the condition or its symptoms. For endometriosis that includes pain, migration of endometrial tissue, endometrial lesions and related infertility, and extends to products regulating the menstrual cycle. For polyendocrine metabolic ovarian syndrome it includes products targeting hyperandrogenism, metabolic regulation, fertility and menstrual cycle regulation. For uterine fibroids it includes menstrual cycle regulation, shrinking or preventing fibroids, and pain management.
